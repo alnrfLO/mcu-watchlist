@@ -1,0 +1,254 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform var(--transition-base),
+    border-color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-elevated);
+}
+
+.watched {
+  border-color: var(--color-gold-dim);
+  box-shadow:
+    0 0 0 1px rgba(201, 162, 39, 0.25),
+    var(--shadow-card);
+}
+
+.orderBadge {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.6rem;
+  z-index: 2;
+  background: rgba(10, 10, 10, 0.75);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-gold-soft);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-pill);
+  backdrop-filter: blur(4px);
+}
+
+.poster {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.posterImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.posterType {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  z-index: 1;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.55rem;
+  border-radius: var(--radius-pill);
+  background: rgba(10, 10, 10, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--color-text-secondary);
+}
+
+.posterInitials {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 8vw, 4.5rem);
+  color: rgba(255, 255, 255, 0.14);
+  letter-spacing: 0.05em;
+  user-select: none;
+}
+
+.posterUpcoming {
+  position: absolute;
+  bottom: 0.7rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-gold-soft);
+  border: 1px solid var(--color-gold-dim);
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background: rgba(10, 10, 10, 0.6);
+  white-space: nowrap;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 1.1rem 1.25rem;
+  flex: 1;
+}
+
+.phaseBadge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-red-bright);
+  border: 1px solid rgba(230, 36, 41, 0.4);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-pill);
+}
+
+.title {
+  font-size: 1.15rem;
+  line-height: 1.15;
+}
+
+.meta {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+}
+
+.synopsis {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+  flex: 1;
+}
+
+.upcomingNote {
+  font-size: 0.85rem;
+  color: var(--color-gold-soft);
+  border-top: 1px solid var(--color-border);
+  padding-top: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.watchButton {
+  align-self: flex-start;
+  padding: 0.5rem 1.1rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.watchButton:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold-soft);
+}
+
+.watchButtonActive {
+  background: linear-gradient(90deg, var(--color-red-dark), var(--color-red));
+  border-color: var(--color-red);
+  color: #fff;
+}
+
+.watchButtonActive:hover {
+  color: #fff;
+  border-color: var(--color-red-bright);
+}
+
+.reviewZone {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding-top: 0.6rem;
+  margin-top: 0.2rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.reviewInput {
+  width: 100%;
+  resize: vertical;
+  min-height: 60px;
+  padding: 0.6rem 0.7rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.reviewInput:focus {
+  border-color: var(--color-gold);
+}
+
+.planZone {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-top: 0.6rem;
+  margin-top: 0.2rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.planLabel {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+.planRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.planInput {
+  flex: 1;
+  min-width: 0;
+  padding: 0.5rem 0.6rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  font-size: 0.8rem;
+  color-scheme: dark;
+}
+
+.planInput:focus {
+  border-color: var(--color-gold);
+}
+
+.planClear {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.planClear:hover {
+  color: var(--color-red-bright);
+  border-color: var(--color-red);
+}

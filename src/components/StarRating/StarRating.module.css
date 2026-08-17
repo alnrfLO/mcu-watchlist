@@ -1,0 +1,46 @@
+.stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.starButton {
+  display: inline-flex;
+  padding: 2px;
+  line-height: 0;
+  transition: transform var(--transition-fast);
+}
+
+.interactive .starButton {
+  cursor: pointer;
+}
+
+.interactive .starButton:hover {
+  transform: scale(1.18);
+}
+
+.sm svg {
+  width: 14px;
+  height: 14px;
+}
+
+.md svg {
+  width: 20px;
+  height: 20px;
+}
+
+.lg svg {
+  width: 30px;
+  height: 30px;
+}
+
+.filled {
+  fill: var(--color-gold);
+  stroke: var(--color-gold);
+}
+
+.empty {
+  fill: transparent;
+  stroke: var(--color-border-strong);
+  stroke-width: 1.5px;
+}

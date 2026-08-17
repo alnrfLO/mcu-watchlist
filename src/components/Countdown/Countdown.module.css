@@ -1,0 +1,46 @@
+.countdown {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 72px;
+  padding: 0.75rem 0.5rem;
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.value {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  color: var(--color-gold-soft);
+  line-height: 1;
+}
+
+.label {
+  margin-top: 0.35rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.released {
+  text-align: center;
+  color: var(--color-gold-soft);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 480px) {
+  .unit {
+    min-width: 64px;
+    padding: 0.6rem 0.4rem;
+  }
+}

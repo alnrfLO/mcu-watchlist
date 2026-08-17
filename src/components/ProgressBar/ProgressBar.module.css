@@ -1,0 +1,59 @@
+.wrapper {
+  padding: 1.25rem 0;
+}
+
+.labelRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+
+.label {
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.75rem;
+}
+
+.count {
+  font-weight: 600;
+  color: var(--color-gold-soft);
+  font-size: 0.9rem;
+}
+
+.track {
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.compact .track {
+  height: 6px;
+}
+
+.compact .label {
+  font-size: 0.7rem;
+}
+
+.compact .count {
+  font-size: 0.78rem;
+}
+
+.compact.wrapper {
+  padding: 0;
+}
+
+.fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(
+    90deg,
+    var(--color-red-dark),
+    var(--color-red),
+    var(--color-gold)
+  );
+  transition: width 0.4s ease;
+}

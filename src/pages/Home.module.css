@@ -1,0 +1,45 @@
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding-bottom: 3rem;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.groupTitle {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.groupSaga {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.flatWrapper {
+  padding-bottom: 3rem;
+}
+
+.empty {
+  text-align: center;
+  padding: 3rem 0;
+  color: var(--color-text-secondary);
+}

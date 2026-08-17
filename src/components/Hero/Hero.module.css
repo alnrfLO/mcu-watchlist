@@ -1,0 +1,41 @@
+.hero {
+  padding: 3.5rem 0 2.5rem;
+  text-align: center;
+  border-bottom: 1px solid var(--color-border);
+  background: radial-gradient(
+    ellipse 800px 300px at 50% 0%,
+    rgba(201, 162, 39, 0.08),
+    transparent 70%
+  );
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  color: var(--color-red-bright);
+  font-weight: 600;
+}
+
+.title {
+  max-width: 18ch;
+}
+
+.highlight {
+  color: var(--color-red);
+  text-shadow: 0 0 30px rgba(230, 36, 41, 0.5);
+}
+
+.subtitle {
+  max-width: 56ch;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
