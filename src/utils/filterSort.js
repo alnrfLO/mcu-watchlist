@@ -7,13 +7,13 @@ export function normalizeText(str) {
 
 export const DEFAULT_FILTERS = {
   search: "",
-  status: "all", // 'all' | 'watched' | 'unwatched'
-  saga: "all", // 'all' | 'infinity' | 'multiverse'
-  phase: "all", // 'all' | 1-6
-  type: "all", // 'all' | 'film' | 'serie' | 'special'
-  minRating: 0, // 0-5, 0 = pas de filtre
-  sortBy: "order", // 'order' | 'rating' | 'title' | 'year'
-  orderMode: "release", // 'release' | 'chrono'
+  status: "all",
+  saga: "all",
+  phase: "all",
+  type: "all",
+  minRating: 0,
+  sortBy: "order",
+  orderMode: "release",
 };
 
 export function filterAndSortMovies(movies, entries, filters) {

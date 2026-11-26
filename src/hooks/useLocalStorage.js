@@ -14,7 +14,6 @@ export function useLocalStorage(key, initialValue) {
     try {
       window.localStorage.setItem(key, JSON.stringify(value));
     } catch {
-      // Stockage indisponible (navigation privée, quota dépassé...) : on continue sans persister.
     }
   }, [key, value]);
 

@@ -6,7 +6,7 @@ const modules = import.meta.glob("../assets/posters/*.jpg", {
 const localPosterMap = new Map();
 for (const [path, url] of Object.entries(modules)) {
   const filename = path.slice(path.lastIndexOf("/") + 1);
-  const id = filename.slice(0, -4); // retire l'extension ".jpg"
+  const id = filename.slice(0, -4);
   localPosterMap.set(id, url);
 }
 

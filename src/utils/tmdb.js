@@ -22,7 +22,6 @@ function savePersistentCache(entries) {
       JSON.stringify({ version: CACHE_VERSION, entries }),
     );
   } catch {
-    // Stockage indisponible ou quota dépassé : le cache reste seulement en mémoire.
   }
 }
 
@@ -49,9 +48,6 @@ async function fetchJson(url) {
 async function resolvePosterPath(movie) {
   const searchType = movie.type === "serie" ? "tv" : "movie";
   const query = encodeURIComponent(movie.tmdbTitle ?? movie.title);
-  // Pour une entrée qui cible une saison précise (ex. Loki S2), `movie.year` est
-  // l'année de CETTE saison, pas la première année de diffusion de la série —
-  // la filtrer par first_air_date_year exclurait alors la série elle-même.
   const yearParam = movie.tmdbSeason
     ? ""
     : searchType === "tv"
@@ -69,7 +65,6 @@ async function resolvePosterPath(movie) {
       const seasonData = await fetchJson(seasonUrl);
       if (seasonData.poster_path) return seasonData.poster_path;
     } catch {
-      // On retombe sur l'affiche générale de la série ci-dessous.
     }
   }
 

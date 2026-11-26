@@ -34,11 +34,6 @@ function formatRuntime(movie) {
 }
 
 function Poster({ movie }) {
-  // La présence d'une affiche locale est connue de façon synchrone (résolue au
-  // build par import.meta.glob, voir utils/localPosters.js) : aucune requête
-  // réseau n'est nécessaire pour le savoir, contrairement à un <img onError>
-  // qui, multiplié par ~54 cartes montées d'un coup, saturerait le pool de
-  // connexions du navigateur et retarderait l'affichage de tout le monde.
   const localUrl = getLocalPosterUrl(movie.id);
   const tmdbUrl = useTmdbPoster(movie, !localUrl);
   const theme = POSTER_THEMES[(movie.phase - 1) % POSTER_THEMES.length];
